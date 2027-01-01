@@ -101,7 +101,9 @@ onScroll();
    Khi phần đó đi vào từ đáy màn hình, lực đẩy giảm dần về 0, nên nó đi nhanh hơn phần trước
    và mép trên trượt lên lấn vào đáy phần trước, trong khi cả hai vẫn cùng cuộn. */
 const laps = [...document.querySelectorAll('main > section + section:not(.about), .foot')];
-let lap = 0, tops = [], ticking = false;
+// vh: chiều cao màn hình đã chốt. Trên điện thoại, thanh địa chỉ co giãn khi cuộn làm innerHeight đổi liên tục;
+// nếu tính theo nó, các phần sẽ giật vài chục px dù trang không cuộn. Chỉ cập nhật khi đổi bề ngang hoặc đổi cao hẳn (xoay máy, kéo cửa sổ).
+let lap = 0, tops = [], ticking = false, vw = innerWidth, vh = innerHeight;
 const measure = () => {
   lap = motion.matches ? parseFloat(getComputedStyle(laps[0]).marginTop) * -1 || 0 : 0;
   for (const el of laps) el.style.transform = '';
@@ -110,7 +112,7 @@ const measure = () => {
 };
 const slide = () => {
   ticking = false;
-  const h = innerHeight;
+  const h = vh;
   laps.forEach((el, i) => {
     if (!lap) { el.style.transform = ''; return; }
     // p = 0 khi mép trên vừa chạm đáy màn hình, p = 1 sau khi đi thêm 60% chiều cao màn hình
@@ -120,7 +122,10 @@ const slide = () => {
   });
 };
 addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(slide); } }, { passive: true });
-addEventListener('resize', measure);
+addEventListener('resize', () => {
+  if (innerWidth === vw && Math.abs(innerHeight - vh) < 160) return;
+  vw = innerWidth; vh = innerHeight; measure();
+});
 motion.addEventListener('change', measure);
 new ResizeObserver(measure).observe(document.body);
 measure();

@@ -68,7 +68,7 @@ main>section+section,.foot{z-index:1}
 @media (prefers-reduced-motion:no-preference){
   html{scroll-behavior:smooth}
   :root{--lap:clamp(96px,18vh,200px)}
-  .js main>section+section:not(.about),.js .foot{margin-top:calc(-1*var(--lap));will-change:transform}
+  .js main>section+section:not(.about),.js .foot{margin-top:calc(-1*var(--lap))}
   /* chừa khoảng trống ở đáy mỗi phần cho phần sau lấn vào, để không che nội dung */
   .js .about{padding-bottom:calc(var(--gap) + var(--lap))}
   .js .origin{padding-bottom:calc(var(--gap) + var(--lap))}

@@ -95,6 +95,8 @@ Chuyển cảnh giữa các phần: **không ghim phần nào**. Phần đang xe
 
 - Mức lấn `--lap`: 96–200px (18% chiều cao màn hình), đạt đủ sau khi phần sau đi thêm 60% chiều cao màn hình, rồi hai phần cuộn cùng nhau. Áp dụng cho mọi phần từ Nguồn gốc trở đi và chân trang. Phần Về Thomest không lấn lên hero, để ảnh hero luôn hiện trọn đáy hai chai.
 - Đáy mỗi phần chừa thêm đúng `--lap` khoảng trống để phần sau lấn vào mà không che nội dung.
+- Chuyển cảnh tính theo chiều cao màn hình đã chốt, không theo thanh địa chỉ co giãn trên điện thoại, để các phần không giật khi thanh địa chỉ ẩn hiện.
+- Không đặt `will-change` cố định cho các phần cao; trình duyệt chỉ tách lớp khi phần đó đang trượt, để tiết kiệm bộ nhớ trên iPhone.
 - Nội dung của phần mới (eyebrow, tiêu đề, ảnh, thẻ sản phẩm, các bước) hiện dần: mờ sang rõ, trượt lên 36px trong 1,1 giây, các mục trong danh sách trễ nhau 0,12 giây.
 - Đường cong `--ease` (`cubic-bezier(.16,1,.3,1)`). Bấm menu thì cuộn mượt tới phần đó.
 - Không phóng to hay thu nhỏ ảnh, không hiệu ứng khi tải trang.
