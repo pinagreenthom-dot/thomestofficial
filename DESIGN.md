@@ -19,6 +19,7 @@ Sắc độ dẫn xuất, chỉ pha từ 3 màu trên, không thêm màu mới:
 |---|---|---|
 | `--forest-deep` | `#132B27` | Trạng thái hover của nút rừng |
 | `--cream-deep` | `#E5DCC4` | Nền phần Mua hàng, để tách khỏi nền kem |
+| `--sage` | `#D9D7C5` (kem pha 10% rừng) | Nền chờ của phần đoạn kết, trùng tông vùng sáng của ảnh bóng hoa |
 | `--line` | rừng 20% | Đường kẻ trên nền kem |
 | `--line-dark` | kem 30% | Đường kẻ trên nền rừng |
 
@@ -41,7 +42,9 @@ Sắc độ dẫn xuất, chỉ pha từ 3 màu trên, không thêm màu mới:
 - **Tuyệt đối không phủ lớp màu, gradient hay làm tối lên ảnh hoặc video.** Ảnh hiện nguyên bản.
 - Chữ đặt trên ảnh chỉ khi vùng ảnh bên dưới đủ trơn và tự đủ tương phản. Ví dụ ở hero: chữ kem trên tường gạch đạt trung bình 5,5 : 1, logo 4 : 1. Nếu không đạt thì đưa chữ ra ngoài ảnh (như thanh điều khiển TVC nằm dưới video).
 - Không bo góc ảnh, không viền, không đổ bóng.
-- Ảnh lifestyle ưu tiên chất liệu tự nhiên: gạch đất nung, gỗ, trái cây, ánh sáng ban ngày.
+- Tinh thần ảnh: **tĩnh lặng và chăm sóc nhà**. Ánh sáng tự nhiên hoặc đèn vàng dịu, tông ấm trung tính (gỗ, đá, gốm, vải), cây lá, bóng nắng. Không ảnh đông người, không màu gắt.
+- Ảnh nền đã dùng: tường gạch đất nung (hero), rừng tối (phần TVC, chữ kem đạt tối thiểu 9 : 1 sau khi cắt bỏ dải trời ở mép trên), bóng bàn tay cầm hoa (đoạn kết, chữ rừng đạt tối thiểu 4,1 : 1, 99% diện tích trên 4,6 : 1).
+- Ảnh minh họa Tầm nhìn / Sứ mệnh: gian bếp gỗ đèn ấm, gian bếp đá và gỗ, lá xô thơm. Dùng khung dọc 2 : 3 (ảnh lá 3 : 4), xếp so le, không đặt chữ lên.
 
 ## 3. Logo
 
@@ -98,7 +101,17 @@ Chuyển cảnh giữa các phần: **không ghim phần nào**. Phần đang xe
 - Người dùng bật giảm chuyển động: tắt hết (không lấn, không hiện dần, không cuộn mượt).
 - Mỗi phần phải có nền đặc (kem, kem đậm hoặc rừng) để che được phần phía trước.
 
-## 8. Thiết bị
+## 8. Thứ tự trang
+
+1. Hero: ảnh tường gạch, logo trên ảnh.
+2. Về Thomest: câu trích căn giữa màn hình; Tầm nhìn (ảnh bếp gỗ trái, chữ phải) và Sứ mệnh (chữ trái kèm ảnh lá, ảnh bếp đá phải) xếp so le trên lưới 12 cột.
+3. Nguồn gốc: nền ảnh rừng, TVC bên trái, 4 bước xếp dọc bên phải.
+4. Sản phẩm: 3 thẻ.
+5. Mua hàng.
+6. Đoạn kết "From Homecare to Selfcare": chữ đặt thẳng trên ảnh bóng hoa, trên điện thoại vẫn giữ chữ trên ảnh và dịch khung ảnh để thấy bàn tay cầm hoa.
+7. Chân trang.
+
+## 9. Thiết bị
 
 - Màn hình ngang (máy tính, iPad ngang, điện thoại ngang): ảnh hero tràn khung, lùi sang trái 12vw, cao theo đúng tỉ lệ ảnh nên không bao giờ cắt đáy ảnh (hero có thể dài hơn màn hình). Chữ đặt trên mảng tường gạch bên phải.
 - Màn hình dọc (điện thoại, iPad dọc): ảnh hero ở trên, logo vẫn nằm trên ảnh; tiêu đề ở dải nền rừng bên dưới.
