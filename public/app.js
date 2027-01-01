@@ -19,7 +19,7 @@ const lines = $('[data-lines]');
 const status = $('[data-status]');
 lines.innerHTML = PRODUCTS.map((p) => `
   <li data-id="${p.id}">
-    <img src="/img/${p.id}-600.webp" width="84" height="104" loading="lazy" alt="">
+    <img src="/img/${p.id}-600.webp?v=2" width="84" height="104" loading="lazy" alt="">
     <div><h3>${p.name}</h3><small>${p.size}${p.price ? ' · ' + vnd(p.price) : ''}</small></div>
     <div class="qty" role="group" aria-label="Số lượng ${p.name}">
       <button type="button" data-step="-1" aria-label="Bớt một">−</button>
