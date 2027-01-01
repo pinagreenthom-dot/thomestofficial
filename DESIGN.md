@@ -88,14 +88,15 @@ Hai loại, hai cỡ. **Kích thước cố định, không co giãn theo độ 
 
 ## 7. Chuyển động
 
-Chuyển cảnh giữa các phần theo kiểu lật tấm:
+Chuyển cảnh giữa các phần: **không ghim phần nào**. Phần đang xem cuộn lên bình thường, cùng lúc phần sau đi lên nhanh hơn, nên mép trên của nó trượt lên lấn vào đáy phần đang xem.
 
-- Mỗi phần chính (Hero, Về Thomest, Nguồn gốc, Sản phẩm, Mua hàng) dính lại khi cuộn hết, phần sau trượt lên phủ lên nó. Phần cao hơn màn hình cuộn hết rồi mới dừng ở đáy.
+- Mức lấn `--lap`: 96–200px (18% chiều cao màn hình), đạt đủ sau khi phần sau đi thêm 60% chiều cao màn hình, rồi hai phần cuộn cùng nhau. Áp dụng cho mọi phần từ Về Thomest trở đi và chân trang.
+- Đáy mỗi phần chừa thêm đúng `--lap` khoảng trống để phần sau lấn vào mà không che nội dung.
 - Nội dung của phần mới (eyebrow, tiêu đề, ảnh, thẻ sản phẩm, các bước) hiện dần: mờ sang rõ, trượt lên 36px trong 1,1 giây, các mục trong danh sách trễ nhau 0,12 giây.
 - Đường cong `--ease` (`cubic-bezier(.16,1,.3,1)`). Bấm menu thì cuộn mượt tới phần đó.
 - Không phóng to hay thu nhỏ ảnh, không hiệu ứng khi tải trang.
-- Người dùng bật giảm chuyển động: tắt hết (không dính, không hiện dần, không cuộn mượt).
-- Mỗi phần phải có nền đặc (kem, kem đậm hoặc rừng) để che được phần phía sau.
+- Người dùng bật giảm chuyển động: tắt hết (không lấn, không hiện dần, không cuộn mượt).
+- Mỗi phần phải có nền đặc (kem, kem đậm hoặc rừng) để che được phần phía trước.
 
 ## 8. Thiết bị
 
