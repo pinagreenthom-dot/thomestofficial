@@ -46,7 +46,7 @@ Sắc độ dẫn xuất, chỉ pha từ 3 màu trên, không thêm màu mới:
 ## 3. Logo
 
 - Logo Thomest đặt **thẳng trên ảnh hero**, ở giữa thanh điều hướng, màu kem, không có khung hay nền.
-- Khi cuộn qua ảnh, thanh điều hướng chuyển sang nền kem và logo chuyển sang màu rừng, nhỏ lại.
+- Khi cuộn qua ảnh, thanh điều hướng chuyển ngay sang nền kem và logo sang màu rừng, giữ nguyên cỡ.
 - Chỉ đặt logo lên vùng ảnh trơn (tường, trời, mặt bàn), không đè lên sản phẩm hay chi tiết rối.
 - Không kéo méo, không đổi màu ngoài kem và rừng, không thêm hiệu ứng.
 - Cỡ: 150–236px trên máy tính, 104–150px trên điện thoại.
@@ -71,9 +71,9 @@ Chữ nghiêng dùng để nhấn một hai từ trong tiêu đề, không nghi�
 
 ## 6. Chuyển động
 
-- Nhẹ và chậm: ảnh hero thu nhỏ từ 106% về 100% trong 2,2 giây, ảnh sản phẩm phóng 3% khi hover.
-- Đường cong `--ease` (`cubic-bezier(.16,1,.3,1)`).
-- Tắt hết chuyển động khi người dùng bật giảm chuyển động.
+- **Không dùng chuyển động.** Không animation, không transition, không phóng to/thu nhỏ khi hover, không cuộn mượt.
+- Thay đổi trạng thái (hover nút, mở menu, thanh điều hướng đổi màu) diễn ra tức thì.
+- TVC vẫn tự phát khi cuộn tới, vì đó là nội dung video chứ không phải hiệu ứng giao diện.
 
 ## 7. Thiết bị
 
