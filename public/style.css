@@ -49,10 +49,10 @@ p{text-wrap:pretty}
 .bag{justify-self:end;font-variant-numeric:tabular-nums;white-space:nowrap}
 .menu-btn{display:none;padding:12px 0;font-size:15px;justify-self:start;min-width:44px;text-align:left}
 
-/* hero: ảnh tràn khung, chữ đặt trên mảng tường gạch bên phải */
-.hero{position:relative;height:100vh;height:100svh;min-height:560px;background:var(--forest);color:var(--cream);overflow:hidden}
+/* hero: ảnh tràn khung, lùi trái 12vw, cao theo tỉ lệ ảnh (không cắt đáy, có thể dài hơn màn hình); chữ trên mảng tường gạch bên phải */
+.hero{position:relative;height:max(100vh,112vw*1124/2000);height:max(100svh,112vw*1124/2000);background:var(--forest);color:var(--cream);overflow:hidden}
 .hero-img{position:absolute;inset:0}
-.hero-img img{width:calc(100% + 12vw);max-width:none;margin-left:-12vw;height:100%;object-fit:cover;object-position:65% 50%}
+.hero-img img{width:calc(100% + 12vw);max-width:none;margin-left:-12vw;height:100%;object-fit:cover;object-position:65% 100%}
 .hero-text{position:absolute;z-index:1;right:var(--pad);top:50%;transform:translateY(-46%);width:min(36vw,620px)}
 h1{font-size:clamp(40px,4vw,80px);line-height:1.08;letter-spacing:-.02em;margin-bottom:clamp(24px,2.6vw,40px)}
 .hero .eyebrow::before{background:var(--cream)}
@@ -189,8 +189,6 @@ h1{font-size:clamp(40px,4vw,80px);line-height:1.08;letter-spacing:-.02em;margin-
 /* điện thoại nằm ngang */
 @media (max-height:500px) and (orientation:landscape){
   :root{--head:56px}
-  .hero{min-height:0}
-  .hero-img img{width:100%;margin-left:0}
   .brand svg{width:120px}
   .hero-text{width:min(40vw,360px)}
   h1{font-size:30px;margin-bottom:18px}

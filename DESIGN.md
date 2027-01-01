@@ -77,6 +77,6 @@ Chữ nghiêng dùng để nhấn một hai từ trong tiêu đề, không nghi�
 
 ## 7. Thiết bị
 
-- Màn hình ngang (máy tính, iPad ngang, điện thoại ngang): ảnh hero tràn khung, chữ đặt trên mảng tường gạch bên phải.
+- Màn hình ngang (máy tính, iPad ngang, điện thoại ngang): ảnh hero tràn khung, lùi sang trái 12vw, cao theo đúng tỉ lệ ảnh nên không bao giờ cắt đáy ảnh (hero có thể dài hơn màn hình). Chữ đặt trên mảng tường gạch bên phải.
 - Màn hình dọc (điện thoại, iPad dọc): ảnh hero ở trên, logo vẫn nằm trên ảnh; tiêu đề ở dải nền rừng bên dưới.
 - Từ 900px trở xuống và điện thoại nằm ngang: thanh điều hướng gọn (Menu, logo giữa, Giỏ hàng).
