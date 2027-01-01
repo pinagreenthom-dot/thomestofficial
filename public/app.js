@@ -91,10 +91,55 @@ render();
 /* thanh điều hướng */
 const top_ = $('[data-top]');
 const menu = $('.menu-btn');
-const hero = $('.hero-img');
-const onScroll = () => top_.classList.toggle('solid', hero.getBoundingClientRect().bottom <= top_.offsetHeight);
+const heroImg = $('.hero-img');
+const stacked = matchMedia('(prefers-reduced-motion: no-preference)');
+const sections = [...document.querySelectorAll('main > section')];
+
+/* Các phần dính (sticky) nên vị trí trên màn hình không phản ánh vị trí trong trang: tính theo luồng. */
+const flowTop = (sec) => {
+  let y = sec.parentElement.offsetTop;
+  for (const s of sections) { if (s === sec) break; y += s.offsetHeight; }
+  return y;
+};
+// Phần cao hơn màn hình cuộn hết rồi mới dừng ở đáy, để phần sau trượt lên phủ.
+const setStick = () => { for (const s of sections) s.style.setProperty('--stick', Math.min(0, innerHeight - s.offsetHeight) + 'px'); };
+setStick();
+addEventListener('resize', setStick);
+new ResizeObserver(setStick).observe(document.body);
+
+const onScroll = () => top_.classList.toggle('solid', scrollY >= heroImg.offsetHeight - top_.offsetHeight);
 addEventListener('scroll', onScroll, { passive: true });
 onScroll();
+
+// Neo (#...) nhảy đúng vị trí trong luồng; trình duyệt tự tính sẽ sai khi phần đích đang dính.
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href^="#"]');
+  const target = a && a.hash.length > 1 && document.getElementById(a.hash.slice(1));
+  if (!target) return;
+  e.preventDefault();
+  const sec = target.closest('main > section');
+  const y = target.id === 'dau-trang' ? 0
+    : sec ? flowTop(sec) + (sec === target ? 0 : target.offsetTop - sec.offsetTop) - top_.offsetHeight
+    : target.getBoundingClientRect().top + scrollY - top_.offsetHeight;
+  scrollTo({ top: Math.max(0, y), behavior: stacked.matches ? 'smooth' : 'auto' });
+  history.replaceState(null, '', a.hash);
+});
+
+// Bàn phím: khi ô được chọn nằm trong phần đang bị phủ, cuộn tới nó.
+document.addEventListener('focusin', (e) => {
+  const sec = e.target.closest('main > section');
+  if (!sec || !stacked.matches) return;
+  const t = flowTop(sec), y = t + (e.target.getBoundingClientRect().top - sec.getBoundingClientRect().top);
+  // Không cuộn quá điểm phần sau bắt đầu phủ lên (đáy phần này chạm đáy màn hình).
+  const to = Math.max(0, Math.min(y - innerHeight / 3, t + sec.offsetHeight - innerHeight));
+  if (Math.abs(to - scrollY) > 4 && (y < scrollY + top_.offsetHeight || y > scrollY + innerHeight - 60 || scrollY > t + sec.offsetHeight - innerHeight)) scrollTo({ top: to });
+});
+
+/* nội dung hiện dần khi cuộn tới */
+const reveal = new IntersectionObserver((es) => {
+  for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); reveal.unobserve(e.target); }
+}, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+document.querySelectorAll('[data-reveal]').forEach((el) => reveal.observe(el));
 function setMenu(open) {
   top_.classList.toggle('open', open);
   menu.setAttribute('aria-expanded', open);
@@ -120,6 +165,13 @@ sound.addEventListener('click', () => {
   sound.textContent = film.muted ? 'Bật tiếng' : 'Tắt tiếng';
   if (!film.muted && film.paused) { userPaused = false; start(); }
 });
-new IntersectionObserver(([e]) => {
-  if (e.isIntersecting) { if (!userPaused) start(); } else film.pause();
-}, { threshold: 0.25 }).observe(film);
+// Phát khi TVC trong khung nhìn và chưa bị phần Sản phẩm phủ lên.
+let filmInView = false;
+const origin = film.closest('section');
+const filmCheck = () => {
+  const next = origin.nextElementSibling;
+  const covered = next && scrollY + innerHeight * 0.6 > flowTop(next);
+  if (filmInView && !covered) { if (!userPaused && film.paused) start(); } else if (!film.paused) film.pause();
+};
+new IntersectionObserver(([e]) => { filmInView = e.isIntersecting; filmCheck(); }, { threshold: 0.25 }).observe(film);
+addEventListener('scroll', filmCheck, { passive: true });
