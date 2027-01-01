@@ -97,10 +97,10 @@ const onScroll = () => top_.classList.toggle('solid', scrollY >= heroImg.offsetH
 addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
-/* Chuyển cảnh: mỗi phần (và chân trang) được kéo lên --lap px bằng margin âm, rồi đẩy xuống lại bằng transform.
+/* Chuyển cảnh (trừ phần Về Thomest, để không che đáy ảnh hero): mỗi phần (và chân trang) được kéo lên --lap px bằng margin âm, rồi đẩy xuống lại bằng transform.
    Khi phần đó đi vào từ đáy màn hình, lực đẩy giảm dần về 0, nên nó đi nhanh hơn phần trước
    và mép trên trượt lên lấn vào đáy phần trước, trong khi cả hai vẫn cùng cuộn. */
-const laps = [...document.querySelectorAll('main > section + section, .foot')];
+const laps = [...document.querySelectorAll('main > section + section:not(.about), .foot')];
 let lap = 0, tops = [], ticking = false;
 const measure = () => {
   lap = motion.matches ? parseFloat(getComputedStyle(laps[0]).marginTop) * -1 || 0 : 0;

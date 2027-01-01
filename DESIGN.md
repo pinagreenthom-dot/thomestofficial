@@ -67,7 +67,7 @@ Chữ nghiêng dùng để nhấn một hai từ trong tiêu đề, không nghi�
 
 ## 5. Bố cục và khoảng cách
 
-- Lề hai bên `--pad`: 20–56px. Khoảng đệm trên và dưới của mọi phần dùng chung `--gap`: 72–144px (9vw); đáy mỗi phần cộng thêm `--lap` cho phần sau lấn vào. Câu trích Về Thomest nằm giữa khung cao tối đa một màn hình (không quá 720px + thanh đầu trang).
+- Lề hai bên `--pad`: 20–56px. Khoảng đệm trên và dưới của mọi phần dùng chung `--gap`: 72–144px (9vw); đáy mỗi phần cộng thêm `--lap` cho phần sau lấn vào. Câu trích Về Thomest căn giữa theo chiều ngang, trên và dưới cũng chỉ cách `--gap`.
 - Đường kẻ mảnh 1px thay cho khung và hộp.
 - Vùng bấm tối thiểu 44 × 44px.
 
@@ -93,7 +93,7 @@ Hai loại, hai cỡ. **Kích thước cố định, không co giãn theo độ 
 
 Chuyển cảnh giữa các phần: **không ghim phần nào**. Phần đang xem cuộn lên bình thường, cùng lúc phần sau đi lên nhanh hơn, nên mép trên của nó trượt lên lấn vào đáy phần đang xem.
 
-- Mức lấn `--lap`: 96–200px (18% chiều cao màn hình), đạt đủ sau khi phần sau đi thêm 60% chiều cao màn hình, rồi hai phần cuộn cùng nhau. Áp dụng cho mọi phần từ Về Thomest trở đi và chân trang.
+- Mức lấn `--lap`: 96–200px (18% chiều cao màn hình), đạt đủ sau khi phần sau đi thêm 60% chiều cao màn hình, rồi hai phần cuộn cùng nhau. Áp dụng cho mọi phần từ Nguồn gốc trở đi và chân trang. Phần Về Thomest không lấn lên hero, để ảnh hero luôn hiện trọn đáy hai chai.
 - Đáy mỗi phần chừa thêm đúng `--lap` khoảng trống để phần sau lấn vào mà không che nội dung.
 - Nội dung của phần mới (eyebrow, tiêu đề, ảnh, thẻ sản phẩm, các bước) hiện dần: mờ sang rõ, trượt lên 36px trong 1,1 giây, các mục trong danh sách trễ nhau 0,12 giây.
 - Đường cong `--ease` (`cubic-bezier(.16,1,.3,1)`). Bấm menu thì cuộn mượt tới phần đó.

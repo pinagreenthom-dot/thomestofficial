@@ -69,7 +69,7 @@ main>section+section,.foot{z-index:1}
 @media (prefers-reduced-motion:no-preference){
   html{scroll-behavior:smooth}
   :root{--lap:clamp(96px,18vh,200px)}
-  .js main>section+section,.js .foot{margin-top:calc(-1*var(--lap));will-change:transform}
+  .js main>section+section:not(.about),.js .foot{margin-top:calc(-1*var(--lap));will-change:transform}
   /* chừa khoảng trống ở đáy mỗi phần cho phần sau lấn vào, để không che nội dung */
   .js .about{padding-bottom:calc(var(--gap) + var(--lap))}
   .js .origin{padding-bottom:calc(var(--gap) + var(--lap))}
@@ -85,7 +85,7 @@ main>section+section,.foot{z-index:1}
 
 /* about: câu trích giữa màn hình, rồi tầm nhìn / sứ mệnh xếp so le với ảnh */
 .about{padding-block:0 var(--gap)}
-.quote{min-height:min(100svh,calc(var(--head) + 720px));display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-top:var(--head)}
+.quote{display:flex;flex-direction:column;align-items:center;text-align:center;padding-block:var(--gap)}
 .quote .eyebrow{justify-content:center}
 .statement{font-size:clamp(30px,3.8vw,64px);line-height:1.22;letter-spacing:-.012em;max-width:19em;color:var(--forest)}
 .vm{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2vw,32px);row-gap:clamp(64px,9vw,144px)}
