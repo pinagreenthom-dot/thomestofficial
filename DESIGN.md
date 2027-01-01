@@ -10,7 +10,7 @@ Chỉ dùng 3 màu thương hiệu.
 | Token | Mã | Tên | Vai trò |
 |---|---|---|---|
 | `--forest` | `#1C3E38` | Rừng | Chữ chính, nút, nền các mảng tối (Nguồn gốc, chân trang, dải chữ hero trên màn hình dọc) |
-| `--cream` | `#EEE8D5` | Kem | Nền trang, chữ trên nền rừng, logo đặt trên ảnh |
+| `--cream` | `#EEE8D5` | Kem | Nền trang, chữ trên nền rừng |
 | `--clay` | `#A56446` | Đất nung | Điểm nhấn, dùng ít |
 
 Sắc độ dẫn xuất, chỉ pha từ 3 màu trên, không thêm màu mới:
@@ -40,16 +40,16 @@ Sắc độ dẫn xuất, chỉ pha từ 3 màu trên, không thêm màu mới:
 ## 2. Ảnh
 
 - **Tuyệt đối không phủ lớp màu, gradient hay làm tối lên ảnh hoặc video.** Ảnh hiện nguyên bản.
-- Chữ đặt trên ảnh chỉ khi vùng ảnh bên dưới đủ trơn và tự đủ tương phản. Ví dụ ở hero: chữ kem trên tường gạch đạt trung bình 5,5 : 1, logo 4 : 1. Nếu không đạt thì đưa chữ ra ngoài ảnh (như thanh điều khiển TVC nằm dưới video).
+- Chữ đặt trên ảnh chỉ khi vùng ảnh bên dưới đủ trơn và tự đủ tương phản. Ví dụ ở hero: chữ rừng trên mảng tường kem góc trái đạt trung bình 7,4 : 1, chỗ kém nhất trên 4,9 : 1. Ảnh sáng thì dùng chữ rừng, ảnh tối thì dùng chữ kem. Nếu không đạt thì đưa chữ ra ngoài ảnh (như thanh điều khiển TVC nằm dưới video).
 - Không bo góc ảnh, không viền, không đổ bóng.
 - Tinh thần ảnh: **tĩnh lặng và chăm sóc nhà**. Ánh sáng tự nhiên hoặc đèn vàng dịu, tông ấm trung tính (gỗ, đá, gốm, vải), cây lá, bóng nắng. Không ảnh đông người, không màu gắt.
-- Ảnh nền đã dùng: tường gạch đất nung (hero), lá tối mờ (phần TVC, chữ kem đạt tối thiểu 5,7 : 1 ở mọi khung màn hình), bóng bàn tay cầm hoa trên tường be (đoạn kết, giữ nguyên khung 4 : 3, không cắt; chữ rừng trên nửa trái đạt tối thiểu 7,2 : 1).
+- Ảnh nền đã dùng: bậu cửa sổ đầy nắng nền kem (hero), lá tối mờ (phần TVC, chữ kem đạt tối thiểu 5,7 : 1 ở mọi khung màn hình), bóng bàn tay cầm hoa trên tường be (đoạn kết, giữ nguyên khung 4 : 3, không cắt; chữ rừng trên nửa trái đạt tối thiểu 7,2 : 1).
 - Ảnh minh họa Tầm nhìn / Sứ mệnh: gian bếp gỗ đèn ấm, gian bếp đá và gỗ, lá xô thơm. Dùng khung dọc 2 : 3 (ảnh lá 3 : 4), xếp so le, không đặt chữ lên.
 
 ## 3. Logo
 
-- Logo Thomest đặt **thẳng trên ảnh hero**, ở giữa thanh điều hướng, màu kem, không có khung hay nền.
-- Khi cuộn qua ảnh, thanh điều hướng chuyển ngay sang nền kem và logo sang màu rừng, giữ nguyên cỡ.
+- Logo Thomest đặt **thẳng trên ảnh hero**, ở giữa thanh điều hướng, không có khung hay nền. Màu logo theo ảnh: ảnh hero hiện tại sáng nên logo và menu màu rừng.
+- Khi cuộn qua ảnh, thanh điều hướng chuyển ngay sang nền kem, logo giữ màu rừng và giữ nguyên cỡ.
 - Chỉ đặt logo lên vùng ảnh trơn (tường, trời, mặt bàn), không đè lên sản phẩm hay chi tiết rối.
 - Không kéo méo, không đổi màu ngoài kem và rừng, không thêm hiệu ứng.
 - Cỡ chuẩn web: rộng 160px (cao 30px) trên máy tính, 122px (cao 23px) từ 900px trở xuống, 117px trên điện thoại nằm ngang.
@@ -103,7 +103,7 @@ Chuyển cảnh giữa các phần: **không ghim phần nào**. Phần đang xe
 
 ## 8. Thứ tự trang
 
-1. Hero: ảnh tường gạch, logo trên ảnh.
+1. Hero: ảnh hai chai trên bậu cửa sổ, logo trên ảnh, chữ ở mảng tường trống góc trên bên trái.
 2. Về Thomest: câu trích căn giữa màn hình; Tầm nhìn (ảnh bếp gỗ trái, chữ phải) và Sứ mệnh (chữ trái kèm ảnh lá, ảnh bếp đá phải) xếp so le trên lưới 12 cột.
 3. Nguồn gốc: nền ảnh lá tối mờ, TVC bên trái, 4 bước xếp dọc bên phải.
 4. Sản phẩm: 3 thẻ.
@@ -113,6 +113,6 @@ Chuyển cảnh giữa các phần: **không ghim phần nào**. Phần đang xe
 
 ## 9. Thiết bị
 
-- Màn hình ngang (máy tính, iPad ngang, điện thoại ngang): ảnh hero tràn đúng bề ngang, cao theo đúng tỉ lệ ảnh (không cắt, không phóng to) để hai chai giữ cỡ vừa; hero có thể thấp hơn màn hình. Chữ đặt trên mảng tường gạch bên phải.
-- Màn hình dọc (điện thoại, iPad dọc): ảnh hero ở trên, logo vẫn nằm trên ảnh; tiêu đề ở dải nền rừng bên dưới.
+- Màn hình ngang (máy tính, iPad ngang, điện thoại ngang): ảnh hero tràn đúng bề ngang, cao theo đúng tỉ lệ ảnh (không cắt, không phóng to) để hai chai giữ cỡ vừa; hero có thể thấp hơn màn hình. Chữ rừng đặt trên mảng tường trống góc trên bên trái, rộng tối đa 27vw để không chạm chai bên trái.
+- Màn hình dọc (điện thoại, iPad dọc): ảnh hero cắt dọc quanh hai chai ở trên, logo vẫn nằm trên ảnh; tiêu đề chữ kem ở dải nền rừng bên dưới.
 - Từ 900px trở xuống và điện thoại nằm ngang: thanh điều hướng gọn (Menu, logo giữa, Giỏ hàng).
