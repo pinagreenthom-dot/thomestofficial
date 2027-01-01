@@ -91,7 +91,8 @@ render();
 /* thanh điều hướng */
 const top_ = $('[data-top]');
 const menu = $('.menu-btn');
-const onScroll = () => top_.classList.toggle('solid', scrollY > 40);
+const hero = $('.hero-img');
+const onScroll = () => top_.classList.toggle('solid', hero.getBoundingClientRect().bottom <= top_.offsetHeight);
 addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 function setMenu(open) {
